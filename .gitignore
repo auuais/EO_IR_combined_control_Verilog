@@ -4,6 +4,7 @@
 *.log
 *.str
 *.bit
+!EO_IR_I2C_Select_Combined.bit
 *.bin
 *.dcp
 *.cache/
